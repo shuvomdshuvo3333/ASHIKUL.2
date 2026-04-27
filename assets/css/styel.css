@@ -1,0 +1,483 @@
+@import url("https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Potta+One&display=swap");
+:root {
+  --font-family: "Poppins", sans-serif;
+  --second-family: "PT Sans", sans-serif;
+  --third-family: "Potta One", sans-serif;
+  --primary-color: #fc0;
+  --text-color: #353535;
+}
+/* * common css start */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+ul,
+ol,
+li {
+  margin: 0;
+  padding: 0;
+}
+ul li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+body {
+  font-family: var(--font-family);
+}
+.container {
+  width: 1400px;
+  margin: auto;
+}
+.btn {
+  padding: 10px 30px;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 180%;
+  border: none;
+  border-radius: 20px;
+}
+.btn-primary {
+  background-color: var(--primary-color);
+}
+.btn-primary:hover {
+  background-color: rgb(237, 207, 83);
+}
+.btn-secondary {
+  background-color: white;
+  color: var(--text-color);
+  border: 1px solid var(--text-color);
+}
+.btn-tersiary {
+  background-color: linear-gradient(130deg, #fc0 0%, #fff5cb 100%);
+  border: 1px solid var(--text-color);
+}
+.btn-tersiary:hover {
+  background-color: none !important;
+}
+.p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 190%;
+  text-align: center;
+  color: var(--text-color);
+  padding-bottom: 57px;
+}
+/* *common css end */
+/* *Header section start */
+.navMenu li a {
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 200%;
+  color: var(--text-color);
+  padding: 0 20px !important;
+  position: relative;
+  color: var(--text-color);
+}
+
+.navMenu li a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  background-color: var(--text-color);
+  transition: width 0.3s ease;
+}
+
+.navMenu li a.active::after,
+.navMenu li a:hover::after {
+  width: 100%;
+}
+/* .navbar-toggler:focus,
+ .navbar-toggler:active{
+  outline: none !important;
+  box-shadow: none !important;
+ 
+}  */
+
+/* *Header section end */
+/* *Main section start*/
+/* * Banner section start */
+#banner {
+  padding: 100px 0;
+  position: relative;
+  background: #fbfbfb;
+}
+#banner .bannerText .greeting {
+  padding-bottom: 20px;
+  font-weight: 400;
+  font-size: 24px;
+  color: var(--text-color);
+}
+#banner .bannerText .greeting span {
+  color: var(--primary-color);
+}
+#banner .bannerText h1 {
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 64px;
+  color: var(--text-color);
+}
+#banner .bannerText .para {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 180%;
+  color: var(--text-color);
+  margin: 25px 0 40px 0;
+}
+#banner .bannerText .socoal-icon span {
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 180%;
+  color: var(--third-family);
+  
+}
+#banner .bannerText .socoal-icon a {
+  margin: 0px 8px;
+  color: var(--text-color);
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 50%;
+  background-color: #f4f3f3;
+  width: 45px;
+  display:inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 50px[];
+}
+
+#banner .bannerText .socoal-icon a:hover {
+  background-color: lightgray;
+  border: 1px solid var(--text-color);
+}
+
+#banner .bannerImg img {
+  width: 100%;
+}
+#banner .mouse {
+  position: absolute;
+  font-size: 40px;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* * Banner section end*/
+/* * About me section start*/
+#aboutMe {
+  padding: 60px 0 0;
+  background: linear-gradient(130deg, #fc0 0%, #fff5cb 100%);
+}
+#aboutMe .Image img {
+  width: 100%;
+}
+#aboutMe .aboutInfo {
+  padding-top: 45px;
+}
+#aboutMe .aboutInfo h2 {
+  font-weight: 700;
+  font-size: 50px;
+  color: var(--text-color);
+}
+#aboutMe .aboutInfo .bio {
+  padding: 40px 0 50px 0;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 190%;
+  color: var(--text-color);
+}
+#aboutMe .ellipse{
+  width:80%
+
+}
+
+/* * About me section end*/
+/* *apprisal card start */
+#apprisal {
+  padding: 75px 0px 75px 0px;
+  background: #fbfbfb;
+}
+#apprisal .row {
+  justify-content: space-between;
+}
+#apprisal .apprisalCard {
+  border-radius: 20px;
+  align-items: center;
+  width: 350px;
+  height: 367px;
+  box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+  background: #fff;
+  border: none;
+}
+#apprisal .apprisalCard:hover {
+  background-color: rgb(57, 247, 142);
+}
+#apprisal .apprisalCard {
+  padding: 30px 0 18px 0px;
+  text-align: center;
+}
+#apprisal .apprisalCard img {
+  width: 78px;
+}
+
+#apprisal .apprisalCard h2 {
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 180%;
+  text-align: center;
+  color: var(--text-color);
+  padding-bottom: 14px;
+}
+/* *apprisal card end */
+/* *brand section start */
+#branding {
+  padding: 63px 0 63px 0;
+  
+}
+#branding .container {
+  background: linear-gradient(130deg, #fc0 0%, #fff5cb 100%);
+}
+
+#branding .brandImg img {
+  width: 100%;
+}
+#branding .brandText h3 {
+  font-weight: 700;
+  font-size: 44px;
+  color: var(--text-color);
+  padding: 50px 0 35px 0;
+}
+#branding .brandText .paragraph {
+  padding-bottom: 70px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 190%;
+  color: var(--text-color);
+}
+#branding .ellipse{
+  width:80%
+
+}
+/* *brand section end */
+/* *service section start */
+#service {
+  padding: 70px 0;
+  background: #fbfbfb;
+}
+
+#service .serviceCard .row {
+  align-items: center;
+  /* justify-content: center; */
+  align-content: space-between;
+  
+}
+#service .ser-left .serviceCard .leftCard {
+  padding: 18px 30px;
+  width: 350px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  border: none;
+  border-radius: 20px;
+}
+
+#service .serviceCard .leftCard .serviceImage img {
+  width: 40px;
+}
+#service .serviceCard .leftCard .row{
+  align-items: center;
+ 
+}
+
+#service .ser-left .serviceCard .leftCard .serviceTitle h3 {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 180%;
+  color: var(--text-color);
+}
+#service .ser-left .serviceCard .leftCard .serviceTitle p {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 180%;
+  color: var(--text-color);
+}
+
+#service .ser-right h2 {
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 50px;
+  text-align: right;
+  color: var(--text-color);
+  padding: 30px;
+}
+#service .ser-right p {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 190%;
+  text-align: right;
+  color: var(--text-color);
+}
+
+#service .ser-right .clintMarking .clientHappy1 .satisfaction {
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 40px;
+  text-align: right;
+  color: var(--text-color);
+}
+#service .ser-right .clintMarking .clientHappy1 .client {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 180%;
+  color: var(--text-color);
+  text-align: right;
+}
+
+/* *service section end*/
+/* *Task section start */
+#task {
+  padding: 35px 0;
+  background: #fff7d5;
+}
+
+#task h3 {
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 50px;
+  text-align: center;
+  color: var(--text-color);
+  padding: 13px 0 13px 0;
+}
+#task p {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 180%;
+  text-align: center;
+  color: var(--text-color);
+  padding-bottom: 72px;
+}
+#task .taskCard1 {
+  border: 0.1px solid #cab5b5;
+  border-radius: 12px;
+  width: 350px;
+  height: 422px;
+  box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.06);
+  background: #fff;
+  border: none;
+  text-align: center;
+}
+#task .taskSector .row {
+  align-items: center;
+  justify-content: space-between;
+}
+#task .taskSector .taskCard1 img {
+  width: 88px;
+  padding: 32px 0 29px 0;
+}
+#task .taskCard1 h4 {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 180%;
+  text-align: center;
+  color: var(--text-color);
+}
+.taskCard1{
+    background-color: #fc0;color-interpolation-filters: ;
+}
+#task .taskSector.taskCard1 p {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 180%;
+  text-align: center;
+  color: #7a7a7a;
+  padding: 50px;
+}
+#task .taskCard2 {
+  border: 0.1px solid #353535;
+  border-radius: 12px;
+  width: 372px;
+  height: 448px;
+  box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.06);
+  background: linear-gradient(151deg, #fc0 0%, #ffe476 98.84%);
+  border: none;
+  text-align: center;
+}
+#task .taskCard2 img {
+  width: 88px;
+  padding: 32px 0 20px 0;
+}
+#task .taskCard2 h3 {
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 180%;
+  text-align: center;
+  color: var(--text-color);
+}
+/* *Task section end */
+/* *Feedback section staret */
+#feedback {
+  padding: 92px 0px;
+  background: #fbfbfb;
+}
+
+#feedback .feedbackMyclient h2 {
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 135%;
+  color: var(--text-color);
+}
+#feedback .feedbackMyclient p {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 180%;
+  color: #7a7a7a;
+  padding: 13px 0 63px 0px;
+}
+#feedback .feedbacClient .row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#feedback .feedbacClient .clientImg img {
+  width: 511px;
+}
+#feedback .feedbacClient .feedbackOne p {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 200%;
+  color: #7a7a7a;
+}
+
+#feedback .feedbacClient .feedbackOne h5 {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 200%;
+  color: var(--text-color);
+}
+#feedback .feedbacClient .feedbackOne h6 {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 200%;
+  /* text-align: center; */
+  color: #7a7a7a;
+}
+/* *Feedback section end*/
+
+
+/* *Main section end */
+
+
